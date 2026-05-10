@@ -12,45 +12,39 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
 </head>
 
-<body class="min-vh-100 d-flex flex-column justify-content-between">
+<body class="d-flex flex-column justify-content-between">
     <header class="bg-dark align-items-center py-5">
         <h1 class="text-white text-center">Welcome {{session['first']}}</h1>
+        <form method="POST">
+            <button type="submit" class="btn btn-danger float-end mx-5" name="logout">Log Out</button>
+        </form>
     </header>
     <main>
-        <div class="d-flex justify-content-center align-self-center">
+        <div class="d-flex justify-content-center align-self-center" style="margin-top: 10rem;">
             <a href="#">
-                <div class="card text-white mx-4" style="width: 25rem; height: 18rem;">
-                    <img src="..." class="card-img" alt="...">
+                <div class="card text-white mx-4" style="width: 25rem; height: 16rem;">
+                    <img src="static/beautiful-big-mountain-forest-landscape.jpg" class="card-img" alt="...">
                     <div class="card-img-overlay">
-                        <h4 class="card-title">Card title</h4>
-                        <p class="card-text"><small>This is a wider card with supporting text below as a natural
-                                lead-in
-                                to
-                                additional content. This content is a little bit longer.</small></p>
+                        <h4 class="card-title">Mountains</h4>
+                        <p class="card-text"><small>Enjoy the serenity in the mountains!</small></p>
                     </div>
                 </div>
             </a>
             <a href="#">
-                <div class="card text-white mx-4" style="width: 25rem; height: 18rem;">
-                    <img src="..." class="card-img" alt="...">
+                <div class="card text-white mx-4" style="width: 25rem; height: 16rem;">
+                    <img src="static/beautiful.jpg" class="card-img" alt="...">
                     <div class="card-img-overlay">
-                        <h4 class="card-title">Card title</h4>
-                        <p class="card-text"><small>This is a wider card with supporting text below as a natural
-                                lead-in
-                                to
-                                additional content. This content is a little bit longer.</small></p>
+                        <h4 class="card-title">Beaches</h4>
+                        <p class="card-text"><small>A calm evening walk on the beach.</small></p>
                     </div>
                 </div>
             </a>
             <a href="#">
-                <div class="card text-white mx-4" style="width: 25rem; height: 18rem;">
-                    <img src="..." class="card-img" alt="...">
+                <div class="card text-white mx-4" style="width: 25rem; height: 16rem;">
+                    <img src="static/new-york-city.jpg" class="card-img" alt="...">
                     <div class="card-img-overlay">
-                        <h4 class="card-title">Card title</h4>
-                        <p class="card-text"><small>This is a wider card with supporting text below as a natural
-                                lead-in
-                                to
-                                additional content. This content is a little bit longer.</small></p>
+                        <h4 class="card-title">Cities</h4>
+                        <p class="card-text"><small>Party the night away.</small></p>
                     </div>
                 </div>
             </a>

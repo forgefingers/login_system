@@ -49,10 +49,14 @@ def login():
         flash("User not found!")
         return redirect('/')
 
-@app.route('/main')
+@app.route('/main', methods=['GET', 'POST'])
 def main():
     if 'email' not in session:
         flash("Not logged in!")
         return redirect('/')
-    return render_template('main.html')
+    else:
+        if request.method=='POST':
+            if 'logout' in request.form:
+                return redirect('/')
+        return render_template('main.html')
 app.run(debug=True)
